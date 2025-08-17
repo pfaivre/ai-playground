@@ -12,8 +12,8 @@ They contain also some interesting pitfalls of wrong results in some circumstanc
 
 ## Implemented use cases
  - [research-agent](research-agent) - Make a knowledge research using a specific set of tools/sources (Wikipedia, etc.)
+ - [ocr-agent](ocr-agent) - Extract the text from an image
+ - [audio-transcriptor](audio-transcriptor) Extract the text from an audio sequence
 
 ## Whish list for future use cases
  - Demonstrate the usage of local Python function tooling
- - An OCR agent that reads the text from a series of given images
- - An agent that listens to an audio file and extracts it as text
